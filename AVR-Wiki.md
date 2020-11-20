@@ -1,6 +1,4 @@
-# AVR Wiki
-
-## Introduction
+# Introduction
 The repo AVR contains resources to work with the Adafruit Metro board. The Adafruit Metro board is equiped with an Atmega328 Microcontroller. Other Microcontroller could be added easily. But up to now the support of other avr microntroller was not implemented.
 
 The content of this repository is used in courses for the education of young IT professionals. The goal is to have hands on training material in C. 
