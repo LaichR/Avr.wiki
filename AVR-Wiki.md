@@ -1,5 +1,6 @@
-# Introduction
-The repo AVR contains resources to work with the Adafruit Metro board. The Adafruit Metro board is equiped with an Atmega328 Microcontroller. Other Microcontroller could be added easily. But up to now the support of other avr microntroller was not implemented.
+# Introduction <img src="https://user-images.githubusercontent.com/46196385/99855226-9d52e680-2b86-11eb-9b21-aa7be37c54b5.jpg" width="100" height="100"/> 
+The repo AVR contains resources to work with the Adafruit Metro board. The Adafruit Metro board is equiped with an Atmega328 Microcontroller. 
+Other Microcontroller could be added easily. But up to now the support of other avr microntroller was not implemented.
 
 The content of this repository is used in courses for the education of young IT professionals. The goal is to have hands on training material in C. 
 
